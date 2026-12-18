@@ -22,7 +22,7 @@ Follow these simple steps to run the bot on your machine:
 ### 1. Clone the Repo
 
 ```bash
-git clone https://github.com/DalleDai/ENSO-AUTOMATION-BOT.git
+git clone https://github.com/DalleDaiHQ/ENSO-AUTOMATION-BOT.git
 cd ENSO-AUTOMATION-BOT
 ```
 
@@ -119,7 +119,7 @@ http://user2:pass2@98.76.54.32:8000
 
 **Happy Farming!** 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
@@ -142,8 +142,8 @@ http://user2:pass2@98.76.54.32:8000
 
 ### 💬 Need Help?
 
-* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDai/ENSO-AUTOMATION-BOT/issues)
-* 💡 **Channel**: Join [@cryptodai3](https://t.me/cryptodai3)
+* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDaiHQ/ENSO-AUTOMATION-BOT/issues)
+* 💡 **Channel**: Join [@dalle_dai](https://t.me/dalle_dai)
 * 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
 ---
