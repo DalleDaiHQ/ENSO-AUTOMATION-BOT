@@ -119,7 +119,7 @@ http://user2:pass2@98.76.54.32:8000
 
 **Happy Farming!** 🚀🌾
 
-*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/DalleDai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
@@ -143,7 +143,7 @@ http://user2:pass2@98.76.54.32:8000
 ### 💬 Need Help?
 
 * 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDaiHQ/ENSO-AUTOMATION-BOT/issues)
-* 💡 **Channel**: Join [@dalle_dai](https://t.me/dalle_dai)
+* 💡 **Channel**: Join [@dalle_dai](https://t.me/DalleDai)
 * 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
 ---
